@@ -1,15 +1,15 @@
 body{
     font-family: Arial, sans-serif;
-    background-color: grey;
-    color: white;
-    text-align:center;
-    margin:0;
-    padding:20px;
+    background-color: grey;/*grey background*/
+    color: white;  /* text white */
+    text-align:center;/* text align center */
+    margin:0;/*removes the default browser margin*/
+    padding:20px;/*add inner spacing around page edges*/
 }
-.info {
+.main{
     display:flex;
-    justify-content:center;
-    gap:25px;
+    justify-content:center;/*center the items*/
+    gap:25px;/*space between score time and the start button*/
     align-items:center;
     margin-bottom:15px;
 }
@@ -41,6 +41,6 @@ button {
 transform: scale(1.1);
 }
 #status {
-    margin-top: 15px;
+    margin-top: 15px;/* Separates the status message from #box */ 
     font-size: 18px;
 }
